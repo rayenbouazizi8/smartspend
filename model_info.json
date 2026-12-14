@@ -1,0 +1,12 @@
+{
+    "model": "Logistic Regression",
+    "features": [
+        "clean_description",
+        "amount",
+        "month",
+        "day"
+    ],
+    "accuracy": 0.9048,
+    "macro_f1": 0.9009,
+    "sklearn_version": "1.6.1"
+}
