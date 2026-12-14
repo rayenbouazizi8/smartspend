@@ -1,12 +1,36 @@
 {
-    "model": "Logistic Regression",
-    "features": [
-        "clean_description",
-        "amount",
-        "month",
-        "day"
-    ],
-    "accuracy": 0.9048,
-    "macro_f1": 0.9009,
-    "sklearn_version": "1.6.1"
+  "model_name": "smartspend-transaction-classifier",
+  "algorithm": "Logistic Regression",
+  "text_features": "TF-IDF, unigrams + bigrams on clean_description",
+  "numeric_features": "StandardScaler on amount, month, day",
+  "feature_columns": [
+    "clean_description",
+    "amount",
+    "month",
+    "day"
+  ],
+  "categories": [
+    "Bills & Utilities",
+    "Entertainment",
+    "Food & Dining",
+    "Groceries",
+    "Health & Fitness",
+    "Miscellaneous",
+    "Shopping",
+    "Subscriptions",
+    "Transportation",
+    "Travel"
+  ],
+  "sklearn_version": "1.6.1",
+  "trained_at": "2026-12-14T12:09:49+00:00",
+  "training_rows": 8400,
+  "validation_split": "stratified 80/20, random_state=42",
+  "validation_accuracy": 0.9048,
+  "validation_macro_f1": 0.9009,
+  "cv5_accuracy_mean": 0.8996,
+  "cv5_macro_f1_mean": 0.8965,
+  "recommended_confidence_threshold": 0.5,
+  "label_noise_estimate": 0.101,
+  "input_assumptions": "Positive USD expense amounts only. Income, refunds and other currencies are not supported.",
+  "dataset": "Synthetic Kaggle transactions dataset (not real user data)"
 }
